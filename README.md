@@ -3,6 +3,7 @@
 > **Cloud9 × JetBrains: Sky's The Limit Hackathon 2026 — Category 2 (LoL Macro Scouting & Draft Management) + Best AI-Powered Workflow Story**  
 > **Live Edge App:** [`https://c9-skydraft-fearless.pinnaclefi-app.workers.dev`](https://c9-skydraft-fearless.pinnaclefi-app.workers.dev)  
 > **Demo Video (`1:05`, 1080p):** [`https://youtu.be/L9IaJZscflY`](https://youtu.be/L9IaJZscflY)  
+> **10-Slide Pitch Deck:** [`docs/SkyDraft-Fearless-Pitch-Deck.pdf`](docs/SkyDraft-Fearless-Pitch-Deck.pdf)  
 > **AI Workflow Story:** [`AI_SHOWCASE.md`](AI_SHOWCASE.md) · **License:** [MIT](LICENSE)
 
 **SkyDraft Fearless** is a zero-dependency TypeScript Bo3/Bo5 **Fearless Draft Monte-Carlo Solver** and **GRID Macro Scouting War-Room** built for League of Legends coaching staff. It runs identically on **Node v24+** locally (`< 1s` boot, zero `npm install`) and on **Cloudflare Workers** at the global edge.
@@ -20,8 +21,8 @@
    - Executes `240` seeded (`mulberry32`) rollouts per legal candidate, scoring **Meta/Comfort**, **Synergy/Counter**, **Macro Fit**, and **Fearless Pinch EV**, plus live Cloud9 Win Probability and AD/AP/Frontline/Engage audits.
 4. **GRID Macro Scouting & Interactive Summoner's Rift SVG Map**
    - Visualizes early jungle pathing (`0–4m`), Voidgrub/Drake/Atakhan objectives (`5–20m`), and Baron vision setups (`20m+`), plus 1-click **GRID `seriesState` JSON** ingestion and **Coach Stage Brief** Markdown export.
-5. **JetBrains WebStorm + Junie Integration**
-   - Includes [`.junie/AGENTS.md`](.junie/AGENTS.md), [`.junie/guidelines.md`](.junie/guidelines.md), [`.idea/runConfigurations/`](.idea/runConfigurations/), [`.idea/inspectionProfiles/Project_Default.xml`](.idea/inspectionProfiles/Project_Default.xml), and [`docs/jetbrains/skydraft-api.http`](docs/jetbrains/skydraft-api.http).
+5. **JetBrains WebStorm + JetBrains Air + Junie Integration**
+   - Built & orchestrated with **WebStorm `2026.3.2`**, **JetBrains Air** (`air-plugin` & standalone app), and **Junie CLI (`26.12.2 / 4327.12`)**, including [`.junie/AGENTS.md`](.junie/AGENTS.md), [`.junie/guidelines.md`](.junie/guidelines.md), [`.idea/runConfigurations/`](.idea/runConfigurations/), [`.idea/inspectionProfiles/Project_Default.xml`](.idea/inspectionProfiles/Project_Default.xml), and [`docs/jetbrains/skydraft-api.http`](docs/jetbrains/skydraft-api.http).
 
 ---
 

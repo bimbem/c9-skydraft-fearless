@@ -1,7 +1,7 @@
 # Best AI-Powered Workflow Story — Building SkyDraft Fearless with JetBrains WebStorm & Junie
 
 > **Hackathon:** Cloud9 × JetBrains: Sky's The Limit Hackathon 2026 (`Category 2` + `Best AI-Powered Workflow Story` Bonus)  
-> **IDE & AI Tooling:** JetBrains WebStorm (`2026.3.2`) + JetBrains Junie CLI (`4327.12`) + WebStorm Built-in HTTP Client + `.idea/` Run Configurations
+> **IDE & AI Tooling:** JetBrains WebStorm (`2026.3.2`) + JetBrains Air (`air-plugin` & standalone app) + JetBrains Junie CLI (`26.12.2 / 4327.12`) + WebStorm Built-in HTTP Client + `.idea/` Run Configurations
 
 ---
 
@@ -20,9 +20,12 @@ Instead of repeating architectural rules in every prompt, we anchored the reposi
 
 ---
 
-## 3. Splitting Work Across JetBrains WebStorm + Junie
-1. **Engine & Invariants First (Test-Driven):**
-   - We separated deterministic draft math (`src/fearless-engine.ts`) and GRID GraphQL normalization (`src/grid-client.ts`) from the War-Room UI (`public/`).
+## 3. Orchestrating Parallel Tracks with JetBrains WebStorm, JetBrains Air & Junie
+1. **Agentic Workspace (`JetBrains Air`):**
+   - Using WebStorm `2026.3.2`'s bundled **JetBrains Air** (`air-plugin`) alongside the standalone **JetBrains Air** app, we orchestrated parallel agentic workstreams across the repository while keeping every edit bounded by `.junie/AGENTS.md`:
+     - **Track A (Deterministic Engine & Tests):** `src/fearless-engine.ts` + `test/skydraft.test.ts` (`12/12` passing in `~176ms`).
+     - **Track B (GRID API & Macro Scouting):** `src/grid-client.ts` + `src/macro-scouting.ts` (`seriesState` normalization & Stage Brief export).
+     - **Track C (War-Room UI):** `public/index.html`, `public/styles.css`, `public/app.js` (interactive Summoner's Rift SVG map + 20-step draft board).
    - Using WebStorm's tracked **Run Configurations** ([`.idea/runConfigurations/Run_Test_Suite.xml`](.idea/runConfigurations/Run_Test_Suite.xml)), every refactor ran `node --test test/*.test.ts` (`12/12` passing in `~180ms`).
 2. **Type-Safety & Inspection Guardrails:**
    - WebStorm's TypeScript inspection profile ([`.idea/inspectionProfiles/Project_Default.xml`](.idea/inspectionProfiles/Project_Default.xml)) flagged unused imports and type-only import mismatches before runtime, keeping `node src/dev-server.ts` and `wrangler deploy --dry-run` 100% aligned.
