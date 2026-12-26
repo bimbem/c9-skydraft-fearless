@@ -2,6 +2,7 @@
 
 > **Cloud9 × JetBrains: Sky's The Limit Hackathon 2026 — Category 2 (LoL Macro Scouting & Draft Management) + Best AI-Powered Workflow Story**  
 > **Live Edge App:** [`https://c9-skydraft-fearless.pinnaclefi-app.workers.dev`](https://c9-skydraft-fearless.pinnaclefi-app.workers.dev)  
+> **Demo Video (`1:05`, 1080p):** [`https://youtu.be/L9IaJZscflY`](https://youtu.be/L9IaJZscflY)  
 > **AI Workflow Story:** [`AI_SHOWCASE.md`](AI_SHOWCASE.md) · **License:** [MIT](LICENSE)
 
 **SkyDraft Fearless** is a zero-dependency TypeScript Bo3/Bo5 **Fearless Draft Monte-Carlo Solver** and **GRID Macro Scouting War-Room** built for League of Legends coaching staff. It runs identically on **Node v24+** locally (`< 1s` boot, zero `npm install`) and on **Cloudflare Workers** at the global edge.
