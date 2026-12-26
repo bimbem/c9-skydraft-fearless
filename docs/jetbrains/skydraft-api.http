@@ -1,0 +1,52 @@
+### SkyDraft Fearless — JetBrains WebStorm HTTP Client Suite
+@baseUrl = http://127.0.0.1:4210
+
+### 1. Health Check
+GET {{baseUrl}}/api/health
+Accept: application/json
+
+### 2. Bootstrap Catalog, Opponents & Bo5 Presets
+GET {{baseUrl}}/api/bootstrap
+Accept: application/json
+
+### 3. Macro Scouting Profile (Apex Horizon)
+GET {{baseUrl}}/api/scouting/apex-horizon
+Accept: application/json
+
+### 4. Evaluate Game 5 Hard Fearless Draft State
+POST {{baseUrl}}/api/draft/evaluate
+Content-Type: application/json
+
+{
+  "presetId": "g5-silver-scrapes",
+  "c9Side": "BLUE",
+  "opponentId": "apex-horizon",
+  "mode": "hard_fearless",
+  "blueBans": ["sejuani", "orianna", "kalista"],
+  "redBans": ["rumble", "maokai", "kaisa"],
+  "bluePicks": [],
+  "redPicks": []
+}
+
+### 5. Ingest Official GRID SeriesState JSON Payload
+POST {{baseUrl}}/api/grid/ingest
+Content-Type: application/json
+
+{
+  "mode": "sample"
+}
+
+### 6. Export Coach Stage Brief (Markdown + JSON)
+POST {{baseUrl}}/api/series/brief
+Content-Type: application/json
+
+{
+  "presetId": "g5-silver-scrapes",
+  "c9Side": "BLUE",
+  "opponentId": "apex-horizon",
+  "mode": "hard_fearless",
+  "blueBans": ["sejuani", "orianna", "kalista"],
+  "redBans": ["rumble", "maokai", "kaisa"],
+  "bluePicks": [],
+  "redPicks": []
+}

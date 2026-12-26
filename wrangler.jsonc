@@ -1,0 +1,21 @@
+{
+  "name": "c9-skydraft-fearless",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
+  },
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": {
+    "APP_NAME": "Cloud9 SkyDraft Fearless",
+    "GRID_SERIES_STATE_URL": "https://api-op.grid.gg/live-data-feed/series-state/graphql",
+    "GRID_CENTRAL_DATA_URL": "https://api-op.grid.gg/central-data/graphql",
+    "RATE_LIMIT_PER_MIN": "60"
+  }
+}

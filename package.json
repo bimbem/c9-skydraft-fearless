@@ -1,0 +1,13 @@
+{
+  "name": "c9-skydraft-fearless",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloud9 x JetBrains Sky's The Limit: Bo5 Fearless Draft Monte-Carlo Solver & GRID Macro Scouting War-Room",
+  "scripts": {
+    "start": "node src/dev-server.ts",
+    "dev": "node src/dev-server.ts",
+    "test": "node --test test/*.test.ts",
+    "cf:dry-run": "wrangler deploy --dry-run --outdir dist --config wrangler.jsonc"
+  }
+}

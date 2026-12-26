@@ -1,0 +1,8 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Start Dev Server (Node v24)" type="NodeJSConfigurationType" path-to-js-file="src/dev-server.ts" working-dir="$PROJECT_DIR$">
+    <envs>
+      <env name="PORT" value="4210" />
+    </envs>
+    <method v="2" />
+  </configuration>
+</component>
