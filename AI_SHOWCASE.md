@@ -34,9 +34,10 @@ Instead of repeating architectural rules in every prompt, we anchored the reposi
 
 ---
 
-## 4. Concrete Edge Cases Solved During AI-Assisted Development
-- **The 50-Lock Game 5 Pool Exhaustion Bug:** An initial 45-champion catalog risked leaving an unfilled role in Game 5 when 40 picks + 10 bans targeted a single lane. Expanding `src/data/pro-telemetry.ts` to **60 pro-meta champions (12 per primary role)** and adding automated test #6 (`Game 5 Hard Fearless completes full 20-step draft with 40 prior locks`) eliminated the deadlock permanently.
-- **Role-Pinch Detection Signal:** Added `analyzeRolePinch()` to compare Cloud9 vs. opponent comfort champions remaining per role, surfacing `CRITICAL_PINCH` alerts in both the UI and the exported Coach Stage Brief.
+## 4. Spotlight Moments: Prompts, Caught Bugs & Rejected Changes
+- **The Prompt That Worked:** Anchoring [`.junie/AGENTS.md`](.junie/AGENTS.md) with Node v24 native type-stripping constraints (`import type`, no `enum`, explicit `.ts` imports) and the 60-champion pool invariant (`>= 12` primary champions per role), then instructing **JetBrains Air** to scaffold `src/fearless-engine.ts` (`mulberry32` seeded rollouts) in parallel with `src/grid-client.ts` and `test/skydraft.test.ts` — yielding `12/12` passing tests on the first integration pass.
+- **The Bug an Agent Caught:** Running `test/skydraft.test.ts` (`Test 6: Game 5 Hard Fearless completes full 20-step draft with 40 prior locks` & `Test 7: Role Pinch detection flags CRITICAL_PINCH on Apex Horizon JNG in Game 5`) exposed that an initial 45-champion pool could deadlock Game 5 when 40 prior picks + 10 live bans targeted a single lane. Expanding `src/data/pro-telemetry.ts` to 60 pro-meta champions (12 per primary role) eliminated the deadlock permanently.
+- **The Change We Rejected & Why:** We rejected `Math.random()` Monte-Carlo rollouts and client-side GRID API proxying. Unseeded rollouts made WebStorm `.http` contract checks (`docs/jetbrains/skydraft-api.http`) non-reproducible across runs (`Test 8: Monte-Carlo evaluation is deterministic and executes in <100ms`), and client-side GRID calls would leak `GRID_API_KEY` — so both were replaced with `mulberry32` seeded rollouts and server-isolated GraphQL ingestion.
 - **Zero-Secret GRID Fallback:** `src/grid-client.ts` supports live `x-api-key` GraphQL queries to `seriesState` when configured on the server, while seamlessly ingesting `SAMPLE_GRID_SERIES_PAYLOAD` or custom pasted JSON with zero client-side key exposure.
 
 ---
