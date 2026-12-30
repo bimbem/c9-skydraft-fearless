@@ -1,7 +1,8 @@
 # Best AI-Powered Workflow Story — Building SkyDraft Fearless with JetBrains WebStorm & Junie
 
 > **Hackathon:** Cloud9 × JetBrains: Sky's The Limit Hackathon 2026 (`Category 2` + `Best AI-Powered Workflow Story` Bonus)  
-> **IDE & AI Tooling:** JetBrains WebStorm (`2026.3.2`) + JetBrains Air (`air-plugin` & standalone app) + JetBrains Junie CLI (`26.12.2 / 4327.12`) + WebStorm Built-in HTTP Client + `.idea/` Run Configurations
+> **IDE & AI Tooling:** JetBrains WebStorm (`2026.3.2`) + JetBrains Air (`air-plugin` & standalone app) + JetBrains Junie CLI (`26.12.2 / 4327.12`) + WebStorm Built-in HTTP Client + `.idea/` Run Configurations  
+> **60s AI Workflow Video (X):** https://x.com/ibamieh_jo/status/2138115423443067281
 
 ---
 
